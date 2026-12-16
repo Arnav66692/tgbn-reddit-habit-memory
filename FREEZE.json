@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-16T08:02:18.152701+00:00",
+  "decision": "Final choice based on validation only. Five independent stochastic tree fits have exceeded the published validation comparator and the moving-average control in both halves. See PROTOCOL.md and evidence/selection.json for selection criteria and all screened alternatives. No change after this lock.",
+  "sha256": {
+    "env.sh": "4d1b398fd8e493fe08220a0e8b43a8d82814bcc8f4804f53ce0ef4ab1e698779",
+    "requirements.txt": "b1fc70d9506ad49e1fc81b1bbbc1823c992c604d2532bbd3be8a4814aac52736",
+    "prepare.py": "be2f5338357e947e8e2cfc6f3cab5543438be5fa2615807209395ee2d9cdf9d0",
+    "habits.cpp": "262e7ef6dffe431b03f4610c8759a677509b7b67fb19cc6bb979a0e8fb0d5ee9",
+    "feedback.py": "10763a970573a5e71e18d487c02a52b250aaf26397dfce7aaaac3bd9f6dc5825",
+    "samples.py": "d93a5f286fb7c937c45c1abd8d8a3a07401488a8d455ad26e91ae8c62f45d660",
+    "ranker.py": "26c79e4f5010bdd70ae3134827ac39a6d5015b04e23835025b2f30b45d857dc6",
+    "metric.py": "f5881e69c62b094bf6c572f53ab5e369d5776603cdd5ba8f6930c647afdb70dd",
+    "evaluate.py": "ee05aa50afabce332dcfd5a6ac0960a803185ed05bb9b44b1008d999d2977d3e",
+    "checks.py": "1db8973cf26229cae37c758874b309b3e805b0a8bf7260d0497e960b11731de3",
+    "lock.py": "2e13a9c23755838c7ee90f712396bb7cbe9ead9dd21cc795a10f19aef2cddfab",
+    "reproduce.sh": "fdf38604acbd1008dee025a0fa1b178e8aff508a465e010ef8193a40019944f5",
+    "PROTOCOL.md": "38e2e6124705cf85fb14de18fa7e4826378c3bb524bd00ac69c976697a13b1b4",
+    "evidence/validation_scores.json": "bd105441fa0007242b873de16ad517db3614786b39057d98f4f669504e0677c7",
+    "evidence/fits.json": "a580a8f33b2696eb0e4b4534c4a481ede528b17a13fa03a4908bd3d704607ac0",
+    "evidence/selection.json": "8b3db72fa2ebdc147f8b4712a025b8c566d3358a3a25f04d8d07f329061e0c5f",
+    "evidence/environment.json": "32fbe12594ace39c606ed00f3424e167491e572a7513f906ef731211ebfee31e",
+    "evidence/alignment.json": "f7387c63890a55aa08433e4f91956e132392ca691ff1e8c514da069841b49b29",
+    "research/alignment.py": "67dd72774883fcf708de5e17bebbedae516a8662d75972d6f0d4295e2ef355df",
+    "research/memory.cpp": "043188a5b4e83b75641dca1f1ca2deb47b1c68fb276b5419f9725f074039186d",
+    "research/screen.py": "3409f1624beb2700059c9385b5e6df2115ed082e5b033ef299cdef02427f9638",
+    "research/stream.py": "160230737a0eca91873a226d52c60eee626112caf47504e7507a647a2280dd2a"
+  },
+  "working_inputs": {
+    "events.bin": "be307739aa4bf525e82fa98353ee97aeaff26df70ce052565d0cee70e5184ba8",
+    "validation.bin": "20dda95f84ab4b7cf11c630d5a104df62439b116458c9fb95feaae44b1c8461d",
+    "reddit.zip": "baca03421224661fd5dfa207a763af3f399dfa99f717995ab413347620a8867f"
+  }
+}

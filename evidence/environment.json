@@ -1,0 +1,40 @@
+{
+  "cpu": "Apple M5 Max",
+  "host_gib": 64,
+  "python": "3.12.13",
+  "arch": "arm64",
+  "macos": "27.2.1",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "compute_threads": 1,
+  "dependencies": {
+    "py-tgb": "2.3.0",
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "clint": "0.5.1",
+    "requests": "2.34.2",
+    "tqdm": "4.70.1"
+  },
+  "py_tgb_file_sha256": {
+    "tgb/nodeproppred/evaluate.py": "25302a33b8ada5088a4b05dc8b39735867d58d46158af8f20f71f8888cc78a89",
+    "tgb/nodeproppred/dataset.py": "ceb5ef36e223218345265ccab94de9ca9275e35fbab57afc9e557302429a540e",
+    "tgb/utils/info.py": "1a5af861a632ac7605dbda095653a08e414d4024b85f055aae306de6477be353",
+    "tgb/utils/pre_process.py": "ce1ff3d08c86f82fcb316e753d268fe8eff9b3363b1e97607babd8003f2939f5"
+  },
+  "split_edge_counts": [
+    19021884,
+    4076118,
+    4076116
+  ],
+  "end_times": [
+    1279485232,
+    1286653870,
+    1293839997
+  ],
+  "train_dates": 929,
+  "validation_dates": 83,
+  "preparation_seconds": 104.24098112498177,
+  "training_features_seconds": 39.08168254198972
+}

@@ -1,0 +1,61 @@
+{
+  "split": "validation",
+  "dates": 83,
+  "queries": 562526,
+  "runs": [
+    {
+      "seed": 17,
+      "model": "36660782a8d80fd6d9d2264ea7d8ad83594b45c47a5d0da363966e5fc3e0fa2b",
+      "order_sha": "a31a00b7b3bc28a30ca089e454687163d548236b4c63879bf29afa3b2a6d22eb",
+      "inference_and_scoring_seconds": 332.88367024768377,
+      "mean": 0.6052119200845182,
+      "first_half": 0.6105972375807343,
+      "second_half": 0.5996952533810775,
+      "dates": 83
+    },
+    {
+      "seed": 43,
+      "model": "fa4044154814f70eef3a47f7f7ffbd7bdacc9f7fc43e7abdc93b0cc0cf8c3511",
+      "order_sha": "8eff3c88949c49696644c6425c460866a293e5b81862b599f304b173f8641e00",
+      "inference_and_scoring_seconds": 343.836581795651,
+      "mean": 0.6051817241980473,
+      "first_half": 0.6104346752427667,
+      "second_half": 0.5998006523961394,
+      "dates": 83
+    },
+    {
+      "seed": 79,
+      "model": "c7c4ffd24a43b4c930001e88e34375af1820ca695a625a3277d9620d36008361",
+      "order_sha": "2382cdeef42f9b6e97e192ce96571947ecc9203f99918bcd1d088d08898ad491",
+      "inference_and_scoring_seconds": 325.59723700827453,
+      "mean": 0.6053173957933624,
+      "first_half": 0.6106360552382265,
+      "second_half": 0.5998690129474042,
+      "dates": 83
+    },
+    {
+      "seed": 131,
+      "model": "4c5ffe604e97e667cb08d2bcbabdad3e9fd5905b7e780cdf34215f2bc8450552",
+      "order_sha": "456f687a925d485f9a523b5148f82dcdfe8a5d69894b824c054a24caf98ff263",
+      "inference_and_scoring_seconds": 317.4083071251516,
+      "mean": 0.6052317086562405,
+      "first_half": 0.6105903906156386,
+      "second_half": 0.5997423271368572,
+      "dates": 83
+    },
+    {
+      "seed": 211,
+      "model": "1498cdd0585cb69e617d19fb80c252026ca858c368bdb14ed6b7c8574f8d00fb",
+      "order_sha": "fd04fe3e5a8d2ff5798139253a5a381295b069c541a273c244e634accc37f9ca",
+      "inference_and_scoring_seconds": 314.9314672886976,
+      "mean": 0.605250823484796,
+      "first_half": 0.6106163411653666,
+      "second_half": 0.5997544395193335,
+      "dates": 83
+    }
+  ],
+  "seconds": 1659.653012374998,
+  "peak_mib": 752.109375,
+  "mean": 0.6052387144433929,
+  "sd": 5.087310316466751e-05
+}

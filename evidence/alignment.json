@@ -1,0 +1,56 @@
+[
+  {
+    "training_index": 0,
+    "queries": 1802,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 0.4422953724861145
+  },
+  {
+    "training_index": 116,
+    "queries": 1484,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 232,
+    "queries": 1985,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 348,
+    "queries": 2130,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 464,
+    "queries": 3249,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 580,
+    "queries": 3433,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 696,
+    "queries": 5735,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 812,
+    "queries": 6584,
+    "past_train_cutoff": false,
+    "mean_share_in_window": 1.0
+  },
+  {
+    "training_index": 928,
+    "queries": 6985,
+    "past_train_cutoff": true,
+    "mean_share_in_window": 1.0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "seed": 17,
+      "seconds": 322.3148649169598,
+      "model": "36660782a8d80fd6d9d2264ea7d8ad83594b45c47a5d0da363966e5fc3e0fa2b",
+      "trees": 144,
+      "leaves": 4464,
+      "splits": 4320
+    },
+    {
+      "seed": 43,
+      "seconds": 335.1014241250232,
+      "model": "fa4044154814f70eef3a47f7f7ffbd7bdacc9f7fc43e7abdc93b0cc0cf8c3511",
+      "trees": 144,
+      "leaves": 4464,
+      "splits": 4320
+    },
+    {
+      "seed": 79,
+      "seconds": 173.98258399998304,
+      "model": "c7c4ffd24a43b4c930001e88e34375af1820ca695a625a3277d9620d36008361",
+      "trees": 144,
+      "leaves": 4464,
+      "splits": 4320
+    },
+    {
+      "seed": 131,
+      "seconds": 144.29024070798187,
+      "model": "4c5ffe604e97e667cb08d2bcbabdad3e9fd5905b7e780cdf34215f2bc8450552",
+      "trees": 144,
+      "leaves": 4464,
+      "splits": 4320
+    },
+    {
+      "seed": 211,
+      "seconds": 190.72059970902046,
+      "model": "1498cdd0585cb69e617d19fb80c252026ca858c368bdb14ed6b7c8574f8d00fb",
+      "trees": 144,
+      "leaves": 4464,
+      "splits": 4320
+    }
+  ],
+  "peak_mib": 1286.921875
+}

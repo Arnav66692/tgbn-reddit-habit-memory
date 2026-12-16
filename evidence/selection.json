@@ -1,0 +1,383 @@
+{
+  "selection_seed": 17,
+  "criteria": "Highest full validation mean at 32, 64, 96 or 144 trees. Include co-use and persistence features with improvement of at least 0.0002 over the base model and no loss greater than 0.0002 in either half.",
+  "selected": "feedback_2",
+  "rounds": 144,
+  "features": 108,
+  "stride": 2,
+  "trials": {
+    "tree_1": {
+      "name": "tree_1",
+      "stride": 2,
+      "params": {
+        "objective": "cross_entropy",
+        "num_leaves": 31,
+        "learning_rate": 0.1,
+        "feature_fraction": 0.78,
+        "bagging_fraction": 0.8,
+        "bagging_freq": 1,
+        "min_data_in_leaf": 300,
+        "lambda_l2": 3.0,
+        "max_bin": 127,
+        "seed": 17,
+        "num_threads": 1,
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      },
+      "fit_seconds": 66.63789908395847,
+      "total_seconds": 178.1359082919662,
+      "mib": 1311.890625,
+      "scores": {
+        "32": {
+          "mean": 0.5814834856557568,
+          "first_half": 0.587863499504952,
+          "second_half": 0.574947861712679,
+          "dates": 83
+        },
+        "64": {
+          "mean": 0.5829241102544185,
+          "first_half": 0.5892828574503618,
+          "second_half": 0.576410271663452,
+          "dates": 83
+        },
+        "96": {
+          "mean": 0.5834828377706854,
+          "first_half": 0.5898878102332273,
+          "second_half": 0.5769216464675938,
+          "dates": 83
+        },
+        "144": {
+          "mean": 0.5836216628438707,
+          "first_half": 0.5899624355863052,
+          "second_half": 0.5771262371077184,
+          "dates": 83
+        }
+      },
+      "model": "33952eb1bdc83cfba89fd521a2ffee36577c72e34eac2a5516dd3e23481d6fbc"
+    },
+    "feedback_1": {
+      "name": "feedback_1",
+      "stride": 2,
+      "params": {
+        "objective": "cross_entropy",
+        "num_leaves": 31,
+        "learning_rate": 0.1,
+        "feature_fraction": 0.78,
+        "bagging_fraction": 0.8,
+        "bagging_freq": 1,
+        "min_data_in_leaf": 300,
+        "lambda_l2": 3.0,
+        "max_bin": 127,
+        "seed": 17,
+        "num_threads": 1,
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      },
+      "fit_seconds": 82.91485229204409,
+      "total_seconds": 150.9152064580121,
+      "mib": 1941.53125,
+      "scores": {
+        "32": {
+          "mean": 0.6025467650224366,
+          "first_half": 0.6079307027621383,
+          "second_half": 0.597031511728108,
+          "dates": 83
+        },
+        "64": {
+          "mean": 0.6042096480846001,
+          "first_half": 0.6095848675288075,
+          "second_half": 0.5987033257271193,
+          "dates": 83
+        },
+        "96": {
+          "mean": 0.6047022825533245,
+          "first_half": 0.6099945151704025,
+          "second_half": 0.5992809710919274,
+          "dates": 83
+        },
+        "144": {
+          "mean": 0.6048821625171578,
+          "first_half": 0.6102634592733919,
+          "second_half": 0.5993696146205278,
+          "dates": 83
+        }
+      },
+      "model": "c70bb14df6bc797deebac85e7fce61c937fb0d15f46523398384b683ccd19d90"
+    },
+    "feedback_2": {
+      "name": "feedback_2",
+      "stride": 2,
+      "params": {
+        "objective": "cross_entropy",
+        "num_leaves": 31,
+        "learning_rate": 0.1,
+        "feature_fraction": 0.78,
+        "bagging_fraction": 0.8,
+        "bagging_freq": 1,
+        "min_data_in_leaf": 300,
+        "lambda_l2": 3.0,
+        "max_bin": 127,
+        "seed": 17,
+        "num_threads": 1,
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      },
+      "fit_seconds": 137.85593758395407,
+      "total_seconds": 304.88730362494243,
+      "mib": 1211.90625,
+      "scores": {
+        "32": {
+          "mean": 0.6031650920848015,
+          "first_half": 0.6085589048210442,
+          "second_half": 0.5976397229403577,
+          "dates": 83
+        },
+        "64": {
+          "mean": 0.6045545663669996,
+          "first_half": 0.6100089379653932,
+          "second_half": 0.5989671613149864,
+          "dates": 83
+        },
+        "96": {
+          "mean": 0.6050706960289739,
+          "first_half": 0.6104303630874769,
+          "second_half": 0.5995803053836782,
+          "dates": 83
+        },
+        "144": {
+          "mean": 0.6052119199826759,
+          "first_half": 0.6105972374543014,
+          "second_half": 0.5996952533044254,
+          "dates": 83
+        }
+      },
+      "model": "36660782a8d80fd6d9d2264ea7d8ad83594b45c47a5d0da363966e5fc3e0fa2b"
+    }
+  },
+  "moving_average_official": {
+    "mean": 0.5740962485683613,
+    "first_half": 0.5792388266158164,
+    "second_half": 0.5688282417880414,
+    "dates": 83,
+    "queries": 562526,
+    "seconds": 81.5563630409888,
+    "mib": 1310.828125
+  },
+  "event_screen": {
+    "retrieval": {
+      "mean": 0.5754564084841369,
+      "first_half": 0.582165767286507,
+      "second_half": 0.568583406784148,
+      "dates": 83
+    },
+    "coverage_ceiling": {
+      "mean": 0.8783339722072219,
+      "first_half": 0.8828261363350085,
+      "second_half": 0.873732243100709,
+      "dates": 83
+    },
+    "mass2": {
+      "mean": 0.528805114979221,
+      "first_half": 0.5345105029537189,
+      "second_half": 0.5229605712004671,
+      "dates": 83
+    },
+    "mass7": {
+      "mean": 0.5593407009435668,
+      "first_half": 0.5656728797917728,
+      "second_half": 0.552854078708819,
+      "dates": 83
+    },
+    "mass21": {
+      "mean": 0.574497455773564,
+      "first_half": 0.5809825998687336,
+      "second_half": 0.5678541374321708,
+      "dates": 83
+    },
+    "mass60": {
+      "mean": 0.5723437024370484,
+      "first_half": 0.5799269273783396,
+      "second_half": 0.5645755207898718,
+      "dates": 83
+    },
+    "mass180": {
+      "mean": 0.5570979509629601,
+      "first_half": 0.5656713211454436,
+      "second_half": 0.54831547419066,
+      "dates": 83
+    },
+    "frequency2": {
+      "mean": 0.5306712238978366,
+      "first_half": 0.5364311594985448,
+      "second_half": 0.5247708020629649,
+      "dates": 83
+    },
+    "frequency7": {
+      "mean": 0.5589323115045861,
+      "first_half": 0.5652298273144739,
+      "second_half": 0.5524811977481159,
+      "dates": 83
+    },
+    "frequency21": {
+      "mean": 0.5728461092591016,
+      "first_half": 0.5796718848029816,
+      "second_half": 0.5658538513848831,
+      "dates": 83
+    },
+    "frequency60": {
+      "mean": 0.5704800752483675,
+      "first_half": 0.5782727135092689,
+      "second_half": 0.5624973726396394,
+      "dates": 83
+    },
+    "frequency180": {
+      "mean": 0.5559395218539072,
+      "first_half": 0.5648061917777074,
+      "second_half": 0.546856591688063,
+      "dates": 83
+    },
+    "presence2": {
+      "mean": 0.5229449662086494,
+      "first_half": 0.5285204588454381,
+      "second_half": 0.517233485946573,
+      "dates": 83
+    },
+    "presence7": {
+      "mean": 0.5568880064161172,
+      "first_half": 0.5631067661226744,
+      "second_half": 0.5505175696435464,
+      "dates": 83
+    },
+    "presence21": {
+      "mean": 0.5727154243207977,
+      "first_half": 0.5794306831321114,
+      "second_half": 0.5658363787092081,
+      "dates": 83
+    },
+    "presence60": {
+      "mean": 0.5687715466824753,
+      "first_half": 0.5766926168010645,
+      "second_half": 0.5606572797317254,
+      "dates": 83
+    },
+    "presence180": {
+      "mean": 0.5511885230230746,
+      "first_half": 0.5604568695581775,
+      "second_half": 0.5416941192554084,
+      "dates": 83
+    }
+  },
+  "previous_label_screen": {
+    "retrieval": {
+      "mean": 0.5902809030849555,
+      "first_half": 0.5956038761995265,
+      "second_half": 0.5848281013578341,
+      "dates": 83
+    },
+    "ema": {
+      "mean": 0.5749745874455631,
+      "first_half": 0.5802432878346693,
+      "second_half": 0.5695773821689176,
+      "dates": 83
+    },
+    "coverage_ceiling": {
+      "mean": 0.8920615942395687,
+      "first_half": 0.8951746065549114,
+      "second_half": 0.8888726547945832,
+      "dates": 83
+    },
+    "share1p5": {
+      "mean": 0.5501929264483254,
+      "first_half": 0.5545900713825264,
+      "second_half": 0.5456885340767048,
+      "dates": 83
+    },
+    "share5": {
+      "mean": 0.5711066274417079,
+      "first_half": 0.5762716645952016,
+      "second_half": 0.5658156137722753,
+      "dates": 83
+    },
+    "share14": {
+      "mean": 0.5843425755186488,
+      "first_half": 0.5900345760560659,
+      "second_half": 0.5785117456998311,
+      "dates": 83
+    },
+    "share42": {
+      "mean": 0.5847967233468659,
+      "first_half": 0.5910503216924075,
+      "second_half": 0.5783905982124088,
+      "dates": 83
+    },
+    "share126": {
+      "mean": 0.5707866180800255,
+      "first_half": 0.5784908886477171,
+      "second_half": 0.5628944384740975,
+      "dates": 83
+    },
+    "root1p5": {
+      "mean": 0.5540264456176252,
+      "first_half": 0.5583597017504864,
+      "second_half": 0.5495875003107916,
+      "dates": 83
+    },
+    "root5": {
+      "mean": 0.5773221560656194,
+      "first_half": 0.5824350505717243,
+      "second_half": 0.5720845568154631,
+      "dates": 83
+    },
+    "root14": {
+      "mean": 0.5894008345465449,
+      "first_half": 0.5951934579066718,
+      "second_half": 0.5834669276898298,
+      "dates": 83
+    },
+    "root42": {
+      "mean": 0.5868271339873804,
+      "first_half": 0.593421028176653,
+      "second_half": 0.5800724131105646,
+      "dates": 83
+    },
+    "root126": {
+      "mean": 0.5707497306112653,
+      "first_half": 0.5787601943840178,
+      "second_half": 0.5625438896733236,
+      "dates": 83
+    },
+    "presence1p5": {
+      "mean": 0.5506970520152691,
+      "first_half": 0.5553665412908854,
+      "second_half": 0.5459136727573208,
+      "dates": 83
+    },
+    "presence5": {
+      "mean": 0.5751340507720758,
+      "first_half": 0.5804897073397055,
+      "second_half": 0.5696477684345039,
+      "dates": 83
+    },
+    "presence14": {
+      "mean": 0.5871163804247618,
+      "first_half": 0.5929449588465093,
+      "second_half": 0.5811456415537034,
+      "dates": 83
+    },
+    "presence42": {
+      "mean": 0.5829439781950566,
+      "first_half": 0.5900677084615057,
+      "second_half": 0.5756464984099137,
+      "dates": 83
+    },
+    "presence126": {
+      "mean": 0.5656802423853861,
+      "first_half": 0.5742171316817486,
+      "second_half": 0.5569351362769168,
+      "dates": 83
+    }
+  }
+}
