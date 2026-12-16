@@ -1,0 +1,61 @@
+{
+  "split": "test",
+  "dates": 77,
+  "queries": 517845,
+  "runs": [
+    {
+      "seed": 17,
+      "model": "36660782a8d80fd6d9d2264ea7d8ad83594b45c47a5d0da363966e5fc3e0fa2b",
+      "order_sha": "f22db5ac1336410fb1e18003989a027634fa3f291de07b72a97ac5291145aa48",
+      "inference_and_scoring_seconds": 507.3668438370805,
+      "mean": 0.5908674722132685,
+      "first_half": 0.5949589998249879,
+      "second_half": 0.5866682728222935,
+      "dates": 77
+    },
+    {
+      "seed": 43,
+      "model": "fa4044154814f70eef3a47f7f7ffbd7bdacc9f7fc43e7abdc93b0cc0cf8c3511",
+      "order_sha": "6a54b2cb2da0e8c5d25c917641a1a07dcd64aa80c711e0e20eb7f2b8af929ea4",
+      "inference_and_scoring_seconds": 492.3436274086125,
+      "mean": 0.5908393032597071,
+      "first_half": 0.5948593094339916,
+      "second_half": 0.5867135074492572,
+      "dates": 77
+    },
+    {
+      "seed": 79,
+      "model": "c7c4ffd24a43b4c930001e88e34375af1820ca695a625a3277d9620d36008361",
+      "order_sha": "81a7e60f05e70acec1201a540afc18f18d3bc5390ab1d5b7cbaaaa5d66227b60",
+      "inference_and_scoring_seconds": 478.2546095830039,
+      "mean": 0.5912495486233403,
+      "first_half": 0.5952679282199717,
+      "second_half": 0.5871254221952188,
+      "dates": 77
+    },
+    {
+      "seed": 131,
+      "model": "4c5ffe604e97e667cb08d2bcbabdad3e9fd5905b7e780cdf34215f2bc8450552",
+      "order_sha": "731f5d7f4835eede6e80f67d1d7bd8ae64838c7e512754f2493a7567d469515d",
+      "inference_and_scoring_seconds": 478.4647272922448,
+      "mean": 0.5909434838393575,
+      "first_half": 0.5949768634246869,
+      "second_half": 0.5868039626859929,
+      "dates": 77
+    },
+    {
+      "seed": 211,
+      "model": "1498cdd0585cb69e617d19fb80c252026ca858c368bdb14ed6b7c8574f8d00fb",
+      "order_sha": "b12af1f56911a9936f344b74f26ced21d29439559b42d7757f5d9decfac0e221",
+      "inference_and_scoring_seconds": 478.78863720898516,
+      "mean": 0.5908917834756215,
+      "first_half": 0.5949283139654344,
+      "second_half": 0.5867490284992348,
+      "dates": 77
+    }
+  ],
+  "seconds": 2485.281812041998,
+  "peak_mib": 909.203125,
+  "mean": 0.5909583182822591,
+  "sd": 0.00016724206752554858
+}
