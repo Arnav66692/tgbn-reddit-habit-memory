@@ -56,6 +56,6 @@ This checks the lock, confirms that the full stream begins with the same develop
 - [samples.py](samples.py) and [ranker.py](ranker.py) construct normalized targets and fit the trees.
 - [evaluate.py](evaluate.py) scores each full date before revealing feedback. [metric.py](metric.py) calls the official TGB evaluator and cross-checks every date.
 
-## Data and AI disclosure
+## Data and attribution
 
-TGB distributes this dataset under CC BY-NC. This project is for noncommercial research. The repository contains no data rows, weights, per-user predictions or credentials. OpenAI Codex assisted with research, implementation, experiments, verification and writing. See [attribution and disclosure](ATTRIBUTION.md).
+TGB distributes this dataset under CC BY-NC. This project is for noncommercial research. The repository contains no data rows, weights, per-user predictions or credentials. See [attribution and scope](ATTRIBUTION.md).
